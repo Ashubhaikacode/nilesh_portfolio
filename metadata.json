@@ -1,0 +1,8 @@
+{
+  "name": "Nilesh Dhavde Portfolio",
+  "description": "A sleek, cyber-inspired developer portfolio for Nilesh Dhavde, featuring a deep midnight blue theme with neon sky blue accents and a Gemini-powered interactive assistant.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
